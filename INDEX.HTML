@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+        text-align: center;
+       }
+    </style>
+</head>
+<body style="background-color: wheat; color: blue;">
+    <H1>Light ON-OFF</H1>
+    <button onclick="Togglehere()">Turn ON</button>
+
+    <script>
+        let lightcheck=false;
+
+        function Togglehere(){
+            lightcheck = !lightcheck;
+
+            if(lightcheck){
+                document.body.style.background="red";
+                document.body.style.color="green";
+                document.querySelector("button").innerText="TURN OFF"
+             
+        }
+        else{
+            document.body.style.background="wheat";
+            document.body.style.color="blue";
+            document.querySelector("button").innerText="TURN oN"
+        }
+    }
+
+    </script>
+</body>
+</html>
